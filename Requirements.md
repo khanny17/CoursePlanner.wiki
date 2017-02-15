@@ -24,3 +24,6 @@ These are features to consider for future versions
 * Warnings for prerequisites
 * Make a way for people to submit schedules that are curriculums for the school on the site
 * * i.e. Get the legit, formal data somehow
+* Improved Public Plan system
+* * Tags
+* * Rating system
